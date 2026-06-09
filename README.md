@@ -1,4 +1,4 @@
-## Claudia Krueger
+## Welcome
 
 I am a bioinformatics scientist with experience in multi-omic association studies, population genetics, and end-to-end bioinformatic workflows spanning raw whole-genome sequencing data to biological interpretation. I recently completed my MS in Bioinformatics at Loyola University Chicago, where my thesis examined genetic fine-mapping of the plasma proteome across multi-ancestral populations to improve causal variant identification and evaluate how modeling ancestry-specific linkage disequilibrium patterns influences genomic discovery. I am actively seeking roles in computational biology, statistical genetics, or clinical data science.
 
